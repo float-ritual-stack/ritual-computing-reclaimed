@@ -4,40 +4,43 @@ import Sigil from './Sigil';
 
 const FloatHeader: React.FC = () => {
   return (
-    <header className="text-center mb-16 relative">
-      {/* Floating sigils background */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <Sigil symbol="⚑" className="absolute top-10 left-1/4 animate-float text-neon-cyan/20" />
-        <Sigil symbol="❚" className="absolute top-32 right-1/3 animate-float text-neon-orange/20" />
-        <Sigil symbol="∴" className="absolute bottom-20 left-1/3 animate-float text-neon-purple/20" />
+    <header className="text-center mb-16 relative font-terminal">
+      {/* Terminal status line */}
+      <div className="text-left mb-8 font-mono text-sm">
+        <div className="status-indicator text-neon-green mb-2">
+          SYSTEM ONLINE
+        </div>
+        <div className="text-muted-foreground">
+          <span className="terminal-prompt">connecting to ritual-stack...</span>
+        </div>
       </div>
 
-      {/* Main content */}
+      {/* Main header */}
       <div className="relative z-10">
         <div className="mb-8">
-          <h1 className="text-4xl md:text-6xl font-mono font-bold mb-4 ritual-text">
+          <h1 className="text-4xl md:text-6xl font-terminal font-bold mb-4 ritual-text tracking-header">
             FLOAT.dispatch
           </h1>
-          <div className="text-sm font-mono text-foreground/60 mb-2">
+          <div className="text-sm font-mono text-muted-foreground mb-2 tracking-terminal">
             uid: float.dispatch.2025-06-10.ritual-of-computing
           </div>
-          <div className="flex justify-center gap-2 mb-6">
-            <Sigil symbol="⚑" animated />
-            <Sigil symbol="❚" animated />
-            <Sigil symbol="∴" animated />
+          <div className="flex justify-center gap-4 mb-6">
+            <Sigil symbol="⚑" animated className="text-neon-cyan" />
+            <Sigil symbol="❚" animated className="text-neon-pink" />
+            <Sigil symbol="∴" animated className="text-neon-orange" />
           </div>
         </div>
 
-        <h2 className="text-2xl md:text-4xl font-mystical mb-6 text-glow">
+        <h2 className="text-2xl md:text-4xl font-terminal mb-6 text-glow text-foreground">
           "The Ritual of Computing Has Been Corrupted"
         </h2>
 
-        <div className="text-lg text-foreground/80 font-mono">
-          by <span className="text-neon-pink">Evan Schultz</span>
+        <div className="text-lg text-neon-cyan font-terminal tracking-terminal">
+          by <span className="text-neon-pink font-bold">Evan Schultz</span>
         </div>
 
-        <div className="mt-8 text-sm font-mono text-foreground/60">
-          status: <span className="text-neon-cyan">dispatch</span> • 
+        <div className="mt-8 text-sm font-mono text-muted-foreground tracking-terminal">
+          <span className="text-neon-green">●</span> status: <span className="text-neon-cyan">dispatch</span> • 
           tags: <span className="text-neon-orange">ritual-computing, neurodivergent-tech, burnout-resistance</span>
         </div>
       </div>

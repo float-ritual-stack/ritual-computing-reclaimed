@@ -1,4 +1,3 @@
-
 import React from 'react';
 import FloatHeader from '@/components/FloatHeader';
 import RitualSection from '@/components/RitualSection';
@@ -8,7 +7,7 @@ import Sigil from '@/components/Sigil';
 
 const Index: React.FC = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-ritual-darker via-ritual-dark to-ritual-deep">
+    <div className="min-h-screen bg-background font-terminal">
       <div className="max-w-4xl mx-auto px-6 py-12">
         <FloatHeader />
 
@@ -18,22 +17,22 @@ const Index: React.FC = () => {
           and we're all pretending it's normal.
         </QuoteBlock>
 
-        <div className="text-center my-12 text-muted-foreground font-mono text-sm leading-relaxed">
-          <p>[mystical-tech-witch energy—typing this on a laptop covered in protection sigils while my third cup of coffee grows cold]</p>
+        <div className="text-center my-12 text-muted-foreground font-mono text-sm leading-relaxed tracking-terminal">
+          <p className="terminal-prompt cursor-blink">mystical-tech-witch energy—typing this on a laptop covered in protection sigils while my third cup of coffee grows cold</p>
         </div>
 
         {/* Main content */}
-        <div className="space-y-8 text-lg leading-relaxed font-mystical">
+        <div className="space-y-8 text-lg leading-relaxed font-terminal tracking-terminal">
           <p className="text-foreground">
             The productivity-optimization industrial complex wants you to believe that burnout is a personal failing. 
-            That if you could just <em className="text-neon-pink font-semibold">optimize harder</em>, <em className="text-neon-cyan font-semibold">ship faster</em>, 
-            <em className="text-neon-orange font-semibold">iterate smarter</em>, you'd finally transcend your human limitations and become 
+            That if you could just <em className="text-neon-pink font-bold">optimize harder</em>, <em className="text-neon-cyan font-bold">ship faster</em>, 
+            <em className="text-neon-orange font-bold">iterate smarter</em>, you'd finally transcend your human limitations and become 
             the perfect code-generating automaton they require for quarterly growth targets.
           </p>
 
           <p className="text-foreground">
             But what if your exhaustion isn't a bug—<br/>
-            <Sigil symbol="❚" className="mx-2 text-neon-pink" /> <em className="ritual-text text-xl font-semibold">it's your nervous system correctly identifying that these systems are designed to consume you.</em>
+            <Sigil symbol="❚" className="mx-2 text-neon-pink" /> <em className="ritual-text text-xl font-bold">it's your nervous system correctly identifying that these systems are designed to consume you.</em>
           </p>
         </div>
 
@@ -64,7 +63,7 @@ const Index: React.FC = () => {
             Every framework that says "optimal" really means <em className="text-neon-orange">extractable</em>.
           </p>
 
-          <p className="text-2xl font-mystical text-center ritual-text">
+          <p className="text-2xl font-terminal text-center ritual-text">
             But optimal for whom?
           </p>
 
@@ -101,13 +100,13 @@ const Index: React.FC = () => {
           </p>
 
           <p>But over time, that feeling got replaced with:</p>
-          <ul className="list-none space-y-2 ml-4">
-            <li>- KPI dashboards</li>
-            <li>- AI-integration mandates</li>
-            <li>- optimization rituals that drained the magic</li>
+          <ul className="list-none space-y-2 ml-4 font-mono">
+            <li className="terminal-prompt">KPI dashboards</li>
+            <li className="terminal-prompt">AI-integration mandates</li>
+            <li className="terminal-prompt">optimization rituals that drained the magic</li>
           </ul>
 
-          <p className="text-center text-xl font-mystical">
+          <p className="text-center text-xl font-terminal ritual-text">
             And your soul staged a quiet rebellion.
           </p>
 
@@ -189,7 +188,7 @@ const Index: React.FC = () => {
 
         {/* Footer */}
         <footer className="text-center mt-16 pt-8 border-t border-neon-pink/30">
-          <div className="text-sm font-mono text-muted-foreground space-y-2">
+          <div className="text-sm font-mono text-muted-foreground space-y-2 tracking-terminal">
             <p className="leading-relaxed">Come remember what that feels like.</p>
             <div className="flex justify-center gap-4">
               <Sigil symbol="⸻" className="text-neon-cyan" />

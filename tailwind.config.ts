@@ -63,29 +63,26 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Enhanced mystical cyberpunk palette with better contrast
+				// Terminal-inspired neon palette
 				neon: {
-					pink: '#ff1493', // Better contrast ratio
-					cyan: '#00e6ff', // Improved readability
+					pink: '#ff1493',
+					cyan: '#00ffff', 
 					orange: '#ff7b00',
-					purple: '#8338ec',
-					green: '#00ff88', // Better green contrast
-					yellow: '#ffed4a' // Added for accent
+					purple: '#8a2be2',
+					green: '#00ff00',
+					yellow: '#ffff00'
 				},
-				ritual: {
-					dark: '#080810', // Better base dark
-					darker: '#101018', // Improved contrast
-					deep: '#201030', // Enhanced deep purple
-					blood: '#6a040f',
-					ember: '#dc2626', // Better red contrast
-					flame: '#dc2f02',
-					gold: '#ffd166'
+				terminal: {
+					black: '#000000',
+					gray: '#333333',
+					'light-gray': '#666666',
+					white: '#ffffff'
 				}
 			},
 			borderRadius: {
-				lg: 'var(--radius)',
-				md: 'calc(var(--radius) - 2px)',
-				sm: 'calc(var(--radius) - 4px)'
+				lg: '0rem', // Sharp corners for terminal aesthetic
+				md: '0rem',
+				sm: '0rem'
 			},
 			keyframes: {
 				'accordion-down': {
@@ -104,55 +101,57 @@ export default {
 						height: '0'
 					}
 				},
-				'pulse-glow': {
+				'terminal-shimmer': {
 					'0%, 100%': {
-						opacity: '1',
-						filter: 'brightness(1)'
+						backgroundPosition: '0% 50%'
 					},
 					'50%': {
-						opacity: '0.85',
-						filter: 'brightness(1.15)'
+						backgroundPosition: '100% 50%'
 					}
 				},
-				'float': {
+				'pulse': {
 					'0%, 100%': {
-						transform: 'translateY(0px)'
+						opacity: '1'
 					},
 					'50%': {
-						transform: 'translateY(-8px)'
+						opacity: '0.5'
 					}
 				},
-				'shimmer': {
-					'0%': {
-						backgroundPosition: '-200% 0'
+				'blink': {
+					'0%, 50%': {
+						opacity: '1'
 					},
-					'100%': {
-						backgroundPosition: '200% 0'
+					'51%, 100%': {
+						opacity: '0'
 					}
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
-				'pulse-glow': 'pulse-glow 3s ease-in-out infinite',
-				'float': 'float 6s ease-in-out infinite',
-				'shimmer': 'shimmer 4s linear infinite'
+				'terminal-shimmer': 'terminal-shimmer 3s ease-in-out infinite',
+				'pulse': 'pulse 2s infinite',
+				'blink': 'blink 1s infinite'
 			},
 			fontFamily: {
-				'mono': ['JetBrains Mono', 'monospace'],
-				'mystical': ['Crimson Text', 'serif']
+				'mono': ['JetBrains Mono', 'Space Mono', 'monospace'],
+				'terminal': ['JetBrains Mono', 'monospace']
 			},
 			fontSize: {
-				'xs': ['0.75rem', { lineHeight: '1.5' }],
-				'sm': ['0.875rem', { lineHeight: '1.6' }],
-				'base': ['1rem', { lineHeight: '1.6' }],
-				'lg': ['1.125rem', { lineHeight: '1.6' }],
-				'xl': ['1.25rem', { lineHeight: '1.5' }],
-				'2xl': ['1.5rem', { lineHeight: '1.4' }],
-				'3xl': ['1.875rem', { lineHeight: '1.3' }],
-				'4xl': ['2.25rem', { lineHeight: '1.2' }],
-				'5xl': ['3rem', { lineHeight: '1.1' }],
+				'xs': ['0.75rem', { lineHeight: '1.4' }],
+				'sm': ['0.875rem', { lineHeight: '1.5' }],
+				'base': ['1rem', { lineHeight: '1.5' }],
+				'lg': ['1.125rem', { lineHeight: '1.5' }],
+				'xl': ['1.25rem', { lineHeight: '1.4' }],
+				'2xl': ['1.5rem', { lineHeight: '1.3' }],
+				'3xl': ['1.875rem', { lineHeight: '1.2' }],
+				'4xl': ['2.25rem', { lineHeight: '1.1' }],
+				'5xl': ['3rem', { lineHeight: '1' }],
 				'6xl': ['3.75rem', { lineHeight: '1' }]
+			},
+			letterSpacing: {
+				'terminal': '0.025em',
+				'header': '0.05em'
 			}
 		}
 	},
