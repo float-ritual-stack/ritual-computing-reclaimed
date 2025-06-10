@@ -13,20 +13,20 @@ const QuoteBlock: React.FC<QuoteBlockProps> = ({
   variant = "default" 
 }) => {
   const variantStyles = {
-    default: "border-neon-cyan/30 bg-ritual-deep/20",
-    mystical: "border-neon-purple/30 bg-ritual-blood/20",
-    warning: "border-neon-orange/30 bg-ritual-ember/20"
+    default: "border-neon-cyan/40 bg-ritual-deep/30 quote-enhanced",
+    mystical: "border-neon-purple/40 bg-ritual-blood/30 quote-enhanced",
+    warning: "border-neon-orange/40 bg-ritual-ember/30 quote-enhanced"
   };
 
   return (
     <blockquote className={`
-      border-l-4 pl-6 py-4 my-6 
+      border-l-4 pl-6 py-6 my-8 rounded-r-lg
       ${variantStyles[variant]}
-      border-glow relative
+      transition-all duration-300 hover:bg-opacity-40
     `}>
-      <div className="flex items-start gap-3">
-        <span className="text-2xl flex-shrink-0 mt-1">{icon}</span>
-        <div className="text-lg italic font-mystical text-foreground/95">
+      <div className="flex items-start gap-4">
+        <span className="text-2xl flex-shrink-0 mt-1 filter drop-shadow-lg">{icon}</span>
+        <div className="text-lg font-mystical text-foreground leading-relaxed">
           {children}
         </div>
       </div>

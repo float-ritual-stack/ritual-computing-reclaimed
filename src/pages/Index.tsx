@@ -18,22 +18,22 @@ const Index: React.FC = () => {
           and we're all pretending it's normal.
         </QuoteBlock>
 
-        <div className="text-center my-12 text-foreground/60 font-mono">
+        <div className="text-center my-12 text-muted-foreground font-mono text-sm leading-relaxed">
           <p>[mystical-tech-witch energy—typing this on a laptop covered in protection sigils while my third cup of coffee grows cold]</p>
         </div>
 
         {/* Main content */}
-        <div className="space-y-8 text-lg leading-relaxed">
-          <p>
+        <div className="space-y-8 text-lg leading-relaxed font-mystical">
+          <p className="text-foreground">
             The productivity-optimization industrial complex wants you to believe that burnout is a personal failing. 
-            That if you could just <em className="text-neon-pink">optimize harder</em>, <em className="text-neon-cyan">ship faster</em>, 
-            <em className="text-neon-orange">iterate smarter</em>, you'd finally transcend your human limitations and become 
+            That if you could just <em className="text-neon-pink font-semibold">optimize harder</em>, <em className="text-neon-cyan font-semibold">ship faster</em>, 
+            <em className="text-neon-orange font-semibold">iterate smarter</em>, you'd finally transcend your human limitations and become 
             the perfect code-generating automaton they require for quarterly growth targets.
           </p>
 
-          <p>
+          <p className="text-foreground">
             But what if your exhaustion isn't a bug—<br/>
-            <Sigil symbol="❚" className="mx-2" /> <em className="ritual-text">it's your nervous system correctly identifying that these systems are designed to consume you.</em>
+            <Sigil symbol="❚" className="mx-2 text-neon-pink" /> <em className="ritual-text text-xl font-semibold">it's your nervous system correctly identifying that these systems are designed to consume you.</em>
           </p>
         </div>
 
@@ -188,11 +188,11 @@ const Index: React.FC = () => {
         <CallToAction />
 
         {/* Footer */}
-        <footer className="text-center mt-16 pt-8 border-t border-neon-pink/20">
-          <div className="text-sm font-mono text-foreground/60 space-y-2">
-            <p>Come remember what that feels like.</p>
+        <footer className="text-center mt-16 pt-8 border-t border-neon-pink/30">
+          <div className="text-sm font-mono text-muted-foreground space-y-2">
+            <p className="leading-relaxed">Come remember what that feels like.</p>
             <div className="flex justify-center gap-4">
-              <Sigil symbol="⸻" />
+              <Sigil symbol="⸻" className="text-neon-cyan" />
             </div>
           </div>
         </footer>

@@ -63,20 +63,21 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Mystical cyberpunk palette
+				// Enhanced mystical cyberpunk palette with better contrast
 				neon: {
-					pink: '#ff006e',
-					cyan: '#00f5ff',
+					pink: '#ff1493', // Better contrast ratio
+					cyan: '#00e6ff', // Improved readability
 					orange: '#ff7b00',
 					purple: '#8338ec',
-					green: '#38a3a5'
+					green: '#00ff88', // Better green contrast
+					yellow: '#ffed4a' // Added for accent
 				},
 				ritual: {
-					dark: '#0d0208',
-					darker: '#03071e',
-					deep: '#370617',
+					dark: '#080810', // Better base dark
+					darker: '#101018', // Improved contrast
+					deep: '#201030', // Enhanced deep purple
 					blood: '#6a040f',
-					ember: '#9d0208',
+					ember: '#dc2626', // Better red contrast
 					flame: '#dc2f02',
 					gold: '#ffd166'
 				}
@@ -109,8 +110,8 @@ export default {
 						filter: 'brightness(1)'
 					},
 					'50%': {
-						opacity: '0.8',
-						filter: 'brightness(1.2)'
+						opacity: '0.85',
+						filter: 'brightness(1.15)'
 					}
 				},
 				'float': {
@@ -118,7 +119,7 @@ export default {
 						transform: 'translateY(0px)'
 					},
 					'50%': {
-						transform: 'translateY(-10px)'
+						transform: 'translateY(-8px)'
 					}
 				},
 				'shimmer': {
@@ -135,11 +136,23 @@ export default {
 				'accordion-up': 'accordion-up 0.2s ease-out',
 				'pulse-glow': 'pulse-glow 3s ease-in-out infinite',
 				'float': 'float 6s ease-in-out infinite',
-				'shimmer': 'shimmer 3s linear infinite'
+				'shimmer': 'shimmer 4s linear infinite'
 			},
 			fontFamily: {
-				'mono': ['Courier New', 'monospace'],
-				'mystical': ['Georgia', 'serif']
+				'mono': ['JetBrains Mono', 'monospace'],
+				'mystical': ['Crimson Text', 'serif']
+			},
+			fontSize: {
+				'xs': ['0.75rem', { lineHeight: '1.5' }],
+				'sm': ['0.875rem', { lineHeight: '1.6' }],
+				'base': ['1rem', { lineHeight: '1.6' }],
+				'lg': ['1.125rem', { lineHeight: '1.6' }],
+				'xl': ['1.25rem', { lineHeight: '1.5' }],
+				'2xl': ['1.5rem', { lineHeight: '1.4' }],
+				'3xl': ['1.875rem', { lineHeight: '1.3' }],
+				'4xl': ['2.25rem', { lineHeight: '1.2' }],
+				'5xl': ['3rem', { lineHeight: '1.1' }],
+				'6xl': ['3.75rem', { lineHeight: '1' }]
 			}
 		}
 	},

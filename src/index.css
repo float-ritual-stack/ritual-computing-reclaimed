@@ -4,50 +4,50 @@
 @tailwind utilities;
 
 /* Import mystical fonts */
-@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
 
 /* Definition of the mystical ritual computing design system */
 
 @layer base {
   :root {
-    --background: 13 2 8; /* ritual-dark */
-    --foreground: 255 255 255;
+    --background: 8 8 16; /* darker but not pure black for better readability */
+    --foreground: 250 250 255; /* slightly off-white for less eye strain */
 
-    --card: 3 7 30; /* ritual-darker */
-    --card-foreground: 255 255 255;
+    --card: 16 16 24; /* ritual-darker with better contrast */
+    --card-foreground: 250 250 255;
 
-    --popover: 3 7 30;
-    --popover-foreground: 255 255 255;
+    --popover: 16 16 24;
+    --popover-foreground: 250 250 255;
 
-    --primary: 255 0 110; /* neon-pink */
+    --primary: 255 20 147; /* slightly adjusted neon-pink for better contrast */
     --primary-foreground: 255 255 255;
 
-    --secondary: 55 6 23; /* ritual-deep */
-    --secondary-foreground: 255 255 255;
+    --secondary: 32 16 48; /* ritual-deep with better readability */
+    --secondary-foreground: 250 250 255;
 
-    --muted: 55 6 23;
-    --muted-foreground: 190 190 190;
+    --muted: 48 48 64;
+    --muted-foreground: 200 200 220; /* improved contrast for muted text */
 
-    --accent: 0 245 255; /* neon-cyan */
-    --accent-foreground: 13 2 8;
+    --accent: 0 230 255; /* neon-cyan with better readability */
+    --accent-foreground: 8 8 16;
 
-    --destructive: 157 2 8; /* ritual-ember */
+    --destructive: 220 38 38; /* ritual-ember with better contrast */
     --destructive-foreground: 255 255 255;
 
-    --border: 55 6 23;
-    --input: 55 6 23;
-    --ring: 255 0 110;
+    --border: 64 64 96;
+    --input: 32 32 48;
+    --ring: 255 20 147;
 
     --radius: 0.5rem;
 
-    --sidebar-background: 3 7 30;
-    --sidebar-foreground: 255 255 255;
-    --sidebar-primary: 255 0 110;
+    --sidebar-background: 16 16 24;
+    --sidebar-foreground: 250 250 255;
+    --sidebar-primary: 255 20 147;
     --sidebar-primary-foreground: 255 255 255;
-    --sidebar-accent: 55 6 23;
-    --sidebar-accent-foreground: 255 255 255;
-    --sidebar-border: 55 6 23;
-    --sidebar-ring: 255 0 110;
+    --sidebar-accent: 32 16 48;
+    --sidebar-accent-foreground: 250 250 255;
+    --sidebar-border: 64 64 96;
+    --sidebar-ring: 255 20 147;
   }
 }
 
@@ -59,74 +59,118 @@
   body {
     @apply bg-background text-foreground;
     font-family: 'Crimson Text', serif;
-    background: radial-gradient(ellipse at top, rgba(55, 6, 23, 0.3) 0%, rgba(13, 2, 8, 1) 50%, rgba(3, 7, 30, 1) 100%);
+    background: radial-gradient(ellipse at top, rgba(32, 16, 48, 0.4) 0%, rgba(8, 8, 16, 1) 50%, rgba(16, 16, 24, 1) 100%);
     min-height: 100vh;
+    line-height: 1.6; /* Better line height for readability */
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: 'JetBrains Mono', monospace;
     font-weight: 500;
+    line-height: 1.3; /* Tighter line height for headers */
   }
 
   code, pre {
     font-family: 'JetBrains Mono', monospace;
   }
+
+  /* Improved focus indicators for accessibility */
+  *:focus-visible {
+    outline: 2px solid rgb(255 20 147);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
 }
 
 @layer components {
   .text-glow {
-    text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor;
+    text-shadow: 0 0 8px currentColor, 0 0 16px currentColor;
+    filter: contrast(1.1) brightness(1.05);
   }
 
   .border-glow {
-    box-shadow: 0 0 10px currentColor, inset 0 0 10px rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 8px rgba(255, 20, 147, 0.3), inset 0 0 8px rgba(255, 255, 255, 0.05);
   }
 
   .mystical-gradient {
     background: linear-gradient(135deg, 
-      rgba(255, 0, 110, 0.2) 0%, 
-      rgba(131, 56, 236, 0.2) 25%, 
-      rgba(0, 245, 255, 0.2) 50%, 
-      rgba(255, 123, 0, 0.2) 75%, 
-      rgba(255, 0, 110, 0.2) 100%);
+      rgba(255, 20, 147, 0.15) 0%, 
+      rgba(131, 56, 236, 0.15) 25%, 
+      rgba(0, 230, 255, 0.15) 50%, 
+      rgba(255, 123, 0, 0.15) 75%, 
+      rgba(255, 20, 147, 0.15) 100%);
     background-size: 400% 400%;
     animation: shimmer 8s ease-in-out infinite;
   }
 
   .ritual-text {
-    background: linear-gradient(45deg, #ff006e, #8338ec, #00f5ff, #ff7b00);
-    background-size: 400% 400%;
+    background: linear-gradient(45deg, #ff1493, #8338ec, #00e6ff, #ff7b00);
+    background-size: 300% 300%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     animation: shimmer 6s ease-in-out infinite;
+    font-weight: 600; /* Slightly bolder for better readability */
   }
 
   .sigil {
-    filter: drop-shadow(0 0 8px currentColor);
+    filter: drop-shadow(0 0 6px currentColor);
     transition: all 0.3s ease;
+    font-weight: 500; /* Better weight for sigils */
   }
 
   .sigil:hover {
     transform: scale(1.1) rotate(5deg);
-    filter: drop-shadow(0 0 15px currentColor);
+    filter: drop-shadow(0 0 12px currentColor);
+  }
+
+  /* Enhanced quote styling for better readability */
+  .quote-enhanced {
+    background: rgba(32, 16, 48, 0.3);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 20, 147, 0.2);
+  }
+
+  /* Better link styling */
+  .mystical-link {
+    color: rgb(0 230 255);
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 230, 255, 0.5);
+    text-underline-offset: 3px;
+    transition: all 0.3s ease;
+  }
+
+  .mystical-link:hover {
+    color: rgb(255 20 147);
+    text-decoration-color: rgb(255 20 147);
+    text-shadow: 0 0 8px currentColor;
   }
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar with better contrast */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(55, 6, 23, 0.3);
+  background: rgba(32, 16, 48, 0.5);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(to bottom, #ff006e, #8338ec);
+  background: linear-gradient(to bottom, #ff1493, #8338ec);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(to bottom, #ff7b00, #00f5ff);
+  background: linear-gradient(to bottom, #ff7b00, #00e6ff);
+}
+
+/* Enhanced animation keyframes */
+@keyframes shimmer {
+  '0%': {
+    background-position: '-200% 0';
+  }
+  '100%': {
+    background-position: '200% 0';
+  }
 }
