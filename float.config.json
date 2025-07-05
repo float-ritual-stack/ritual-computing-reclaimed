@@ -1,0 +1,7 @@
+{
+  "projectName": "ritual-computing-reclaimed",
+  "subdomain": "ritual-computing-reclaimed",
+  "framework": "vite",
+  "buildCommand": "npx vite build",
+  "outputDirectory": "dist"
+}
