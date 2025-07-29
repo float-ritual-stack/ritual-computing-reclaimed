@@ -1,1 +1,3 @@
 ritual-computing-reclaimed - SUCCESS
+ritual-computing-reclaimed - ALREADY CONNECTED
+ritual-computing-reclaimed - ALREADY CONNECTED

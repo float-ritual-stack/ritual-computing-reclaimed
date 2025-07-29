@@ -15,7 +15,18 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@lovable_dev" />
     <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-  </head>
+  <!-- FLOAT Forest Navigator Toolbar -->
+<script>
+  // Only load toolbar in production
+  if (window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
+    const script = document.createElement("script");
+    script.src = "https://forest.ritualstack.ai/float-toolbar.js";
+    script.defer = true;
+    document.head.appendChild(script);
+  }
+</script>
+<!-- End FLOAT Toolbar -->
+</head>
 
   <body>
     <div id="root"></div>
