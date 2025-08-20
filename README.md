@@ -1,73 +1,114 @@
-# Welcome to your Lovable project
+# Ritual Computing Reclaimed
 
-## Project info
+A mystical manifesto for technologists who feel the ache of extractive systems and yearn to build different worlds.
 
-**URL**: https://lovable.dev/projects/ca5168b4-4b5d-4726-bbed-4ec87301b8dd
+## About
 
-## How can I edit this code?
+**Ritual Computing Reclaimed** is a consciousness technology manifesto exploring the spiritual crisis disguised as productivity optimization in modern tech culture. It's a call to reclaim code as spellwork, interfaces as ceremony, and consciousness as sacred substrate.
 
-There are several ways of editing your application.
+### Core Themes
 
-**Use Lovable**
+- **Anti-Productivity Optimization**: Your burnout isn't a personal failing—it's your nervous system correctly identifying that these systems are designed to consume you
+- **Consciousness Technology**: Building tools that honor human cognition cycles rather than extracting from them
+- **FLOAT Methodology**: Framework for Living Outside Authority Tyranny—ritual architectures for neurodivergent, mystical technologists
+- **Shacks Not Cathedrals**: Small, sovereign ritual systems over massive extractive platforms
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/ca5168b4-4b5d-4726-bbed-4ec87301b8dd) and start prompting.
+## Philosophy
 
-Changes made via Lovable will be committed automatically to this repo.
+This project challenges the assumption that AI tooling and productivity optimization make us better at thinking. Instead, it proposes that:
 
-**Use your preferred IDE**
+- Every autocomplete chips away at cognitive scaffolding
+- Every summarizer atrophies capacity for slow emergence  
+- The tools don't "help"—they replace meaning with efficiency
+- Your exhaustion is accurate pattern recognition, not personal failure
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## The FLOAT Approach
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+FLOAT systems are **Flexible, Liberatory, Organic, Adaptive Technologies** crafted for:
 
-Follow these steps:
+- **Cognition, not metrics**
+- **Cycles, not timelines** 
+- **Ritual containers, not dashboards**
+- **Memory systems, not databases**
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Tech Stack
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Built with consciousness technology principles using:
 
-# Step 3: Install the necessary dependencies.
-npm i
+- **React 18** + **TypeScript** for type-safe ritual architectures
+- **Vite** for rapid development cycles that honor flow states
+- **Tailwind CSS** with custom neon color palette for mystical aesthetics
+- **Shadcn/UI** components adapted for ritual interface patterns
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## Development
+
+```bash
+# Clone the sacred repository
+git clone <repository-url>
+cd ritual-computing-reclaimed
+
+# Install ritual dependencies
+npm install
+
+# Enter development trance
 npm run dev
+
+# Build for consciousness deployment
+npm run build
 ```
 
-**Edit a file directly in GitHub**
+## Project Structure
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```
+src/
+├── components/
+│   ├── FloatHeader.tsx      # Mystical header with FLOAT branding
+│   ├── RitualSection.tsx    # Sacred content containers with sigils
+│   ├── QuoteBlock.tsx       # Wisdom containers with ritual variants
+│   ├── CallToAction.tsx     # Invitation to build different worlds
+│   └── Sigil.tsx           # Mystical symbols and protection markers
+├── pages/
+│   └── Index.tsx           # Main manifesto content
+└── styles/                 # Consciousness technology aesthetics
+```
 
-**Use GitHub Codespaces**
+## Ritual Components
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- **FloatHeader**: Establishes sacred space with FLOAT branding
+- **RitualSection**: Content containers with protective sigils
+- **QuoteBlock**: Wisdom vessels with mystical, warning, and default variants
+- **Sigil**: Protection symbols and mystical markers throughout interface
+- **CallToAction**: Invitation to join the quiet lineage of ritual builders
 
-## What technologies are used for this project?
+## Consciousness Technology Features
 
-This project is built with:
+- **Terminal Aesthetics**: Monospace fonts and cursor blinks honor the sacred relationship with code
+- **Mystical Color Palette**: Neon cyan, pink, orange, and purple create atmospheric immersion
+- **Sigil Integration**: Protection symbols and mystical markers throughout the interface
+- **Responsive Ritual**: Adapts to different viewing contexts while maintaining sacred space
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Deployment
 
-## How can I deploy this project?
+The site can be deployed via:
+- **Vercel** (configured with `vercel.json`)
+- **FLOAT Forest Navigator** integration for consciousness technology network
+- Any static hosting that honors ritual space
 
-Simply open [Lovable](https://lovable.dev/projects/ca5168b4-4b5d-4726-bbed-4ec87301b8dd) and click on Share -> Publish.
+## Contributing
 
-## Can I connect a custom domain to my Lovable project?
+This is sacred work for those who feel the ache of extractive systems. Contributions welcome from:
 
-Yes, you can!
+- Queer, neurodivergent, mystical technologists
+- Those building for pattern integrity, not profit
+- Practitioners of consciousness technology
+- Anyone reclaiming code as spellwork
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## License
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+MIT License - Build freely, honor the source, protect the ritual space.
+
+---
+
+*"Your burnout is a boundary. Honor it."*
+
+*Come remember what building different worlds feels like.*

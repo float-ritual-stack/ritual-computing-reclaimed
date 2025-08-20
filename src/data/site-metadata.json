@@ -1,0 +1,66 @@
+{
+  "site": {
+    "title": "Ritual Computing Reclaimed | FLOAT Consciousness Technology",
+    "description": "A mystical manifesto for technologists who feel the ache of extractive systems and yearn to build different worlds. Reclaim code as spellwork.",
+    "author": "FLOAT Dispatch",
+    "keywords": "consciousness technology, FLOAT, ritual computing, mystical tech, neurodivergent technologists, anti-productivity",
+    "url": "https://ritual-computing-reclaimed.vercel.app",
+    "siteName": "Ritual Computing Reclaimed"
+  },
+  "openGraph": {
+    "title": "Ritual Computing Reclaimed | FLOAT Consciousness Technology",
+    "description": "A mystical manifesto for technologists who feel the ache of extractive systems. Your burnout isn't a personal failing—it's accurate pattern recognition.",
+    "type": "website",
+    "image": "/ritual.png",
+    "url": "https://ritual-computing-reclaimed.vercel.app",
+    "siteName": "Ritual Computing Reclaimed"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Ritual Computing Reclaimed | FLOAT Consciousness Technology",
+    "description": "A mystical manifesto for technologists. Reclaim code as spellwork, interfaces as ceremony, consciousness as sacred substrate.",
+    "image": "/ritual.png",
+    "creator": "@float_dispatch"
+  },
+  "theme": {
+    "primaryColor": "#00ffff",
+    "backgroundColor": "#000000",
+    "textColor": "#ffffff"
+  },
+  "navigation": {
+    "brand": "FLOAT",
+    "tagline": "Framework for Living Outside Authority Tyranny"
+  },
+  "manifest": {
+    "name": "Ritual Computing Reclaimed",
+    "shortName": "FLOAT Ritual",
+    "description": "Consciousness technology manifesto for mystical technologists",
+    "startUrl": "/",
+    "display": "standalone",
+    "backgroundColor": "#000000",
+    "themeColor": "#00ffff",
+    "icons": [
+      {
+        "src": "/ritual.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  },
+  "quotes": {
+    "taglines": [
+      "Your burnout is a boundary. Honor it.",
+      "Come remember what building different worlds feels like.",
+      "Reclaim code as spellwork, interfaces as ceremony.",
+      "Consciousness as sacred substrate."
+    ],
+    "heroQuote": "The ritual of computing has been corrupted—and we're all pretending it's normal.",
+    "callToAction": "Come build different worlds"
+  },
+  "analytics": {
+    "floatToolbar": {
+      "enabled": true,
+      "script": "https://forest.ritualstack.ai/float-toolbar.js"
+    }
+  }
+}

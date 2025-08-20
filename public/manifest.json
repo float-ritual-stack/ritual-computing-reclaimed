@@ -1,0 +1,16 @@
+{
+  "name": "Ritual Computing Reclaimed",
+  "short_name": "FLOAT Ritual",
+  "description": "Consciousness technology manifesto for mystical technologists",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00ffff",
+  "icons": [
+    {
+      "src": "/ritual.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

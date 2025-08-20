@@ -1,0 +1,96 @@
+{
+  "projects": {
+    "ritual-computing-reclaimed": {
+      "site": {
+        "title": "Ritual Computing Reclaimed | FLOAT Consciousness Technology",
+        "description": "A mystical manifesto for technologists who feel the ache of extractive systems and yearn to build different worlds. Reclaim code as spellwork.",
+        "author": "FLOAT Dispatch",
+        "keywords": "consciousness technology, FLOAT, ritual computing, mystical tech, neurodivergent technologists, anti-productivity",
+        "url": "https://ritual-computing-reclaimed.vercel.app",
+        "siteName": "Ritual Computing Reclaimed"
+      },
+      "openGraph": {
+        "title": "Ritual Computing Reclaimed | FLOAT Consciousness Technology",
+        "description": "A mystical manifesto for technologists who feel the ache of extractive systems. Your burnout isn't a personal failing—it's accurate pattern recognition.",
+        "type": "website",
+        "image": "/ritual.png",
+        "url": "https://ritual-computing-reclaimed.vercel.app",
+        "siteName": "Ritual Computing Reclaimed"
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "title": "Ritual Computing Reclaimed | FLOAT Consciousness Technology",
+        "description": "A mystical manifesto for technologists. Reclaim code as spellwork, interfaces as ceremony, consciousness as sacred substrate.",
+        "image": "/ritual.png",
+        "creator": "@float_dispatch"
+      }
+    },
+    "float-dispatch-manifesto-forge": {
+      "site": {
+        "title": "FLOAT.DISPATCH | Chaos Made Coherent",
+        "description": "A publishing house exploring consciousness technology, ritual computing, and frameworks for living outside authority tyranny.",
+        "author": "FLOAT Dispatch",
+        "keywords": "FLOAT, consciousness technology, publishing, dispatches, techcraft, sigil studies, ritual computing",
+        "url": "https://float-dispatch.vercel.app",
+        "siteName": "FLOAT.DISPATCH"
+      },
+      "openGraph": {
+        "title": "FLOAT.DISPATCH | Chaos Made Coherent",
+        "description": "A publishing house exploring consciousness technology through multiple imprints: TechCraft, Sigil Studies, SPA, Activate, and Interface Poetics.",
+        "type": "website",
+        "image": "/og-float-dispatch.png",
+        "url": "https://float-dispatch.vercel.app",
+        "siteName": "FLOAT.DISPATCH"
+      },
+      "twitter": {
+        "card": "summary_large_image",
+        "title": "FLOAT.DISPATCH | Chaos Made Coherent",
+        "description": "Publishing house for consciousness technology. Five imprints exploring ritual computing, mystical tech, and frameworks for neurodivergent technologists.",
+        "image": "/og-float-dispatch.png",
+        "creator": "@float_dispatch"
+      }
+    }
+  },
+  "shared": {
+    "theme": {
+      "primaryColor": "#00ffff",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff"
+    },
+    "navigation": {
+      "brand": "FLOAT",
+      "tagline": "Framework for Living Outside Authority Tyranny"
+    },
+    "quotes": {
+      "taglines": [
+        "Your burnout is a boundary. Honor it.",
+        "Come remember what building different worlds feels like.",
+        "Reclaim code as spellwork, interfaces as ceremony.",
+        "Consciousness as sacred substrate.",
+        "Chaos made coherent.",
+        "Shacks not cathedrals."
+      ],
+      "heroQuotes": [
+        "The ritual of computing has been corrupted—and we're all pretending it's normal.",
+        "Chaos made coherent through consciousness technology.",
+        "Context isn't noise—it's gravitational mass."
+      ],
+      "callToActions": [
+        "Come build different worlds",
+        "Subscribe for consciousness technology updates",
+        "Join the quiet lineage of ritual builders"
+      ]
+    },
+    "analytics": {
+      "floatToolbar": {
+        "enabled": true,
+        "script": "https://forest.ritualstack.ai/float-toolbar.js"
+      }
+    },
+    "social": {
+      "twitter": "@float_dispatch",
+      "github": "float-workspace",
+      "website": "https://float.ritualstack.ai"
+    }
+  }
+}

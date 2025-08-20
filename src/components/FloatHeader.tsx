@@ -1,8 +1,11 @@
 
 import React from 'react';
 import Sigil from './Sigil';
+import { useSiteMetadata } from '../hooks/useSiteMetadata';
 
 const FloatHeader: React.FC = () => {
+  const metadata = useSiteMetadata();
+  
   return (
     <header className="text-center mb-16 relative font-terminal">
       {/* Terminal status line */}
@@ -19,7 +22,7 @@ const FloatHeader: React.FC = () => {
       <div className="relative z-10">
         <div className="mb-8">
           <h1 className="text-4xl md:text-6xl font-terminal font-bold mb-4 ritual-text tracking-header">
-            FLOAT.dispatch
+            {metadata.navigation.brand}.dispatch
           </h1>
           <div className="text-sm font-mono text-muted-foreground mb-2 tracking-terminal">
             uid: float.dispatch.2025-06-10.ritual-of-computing
@@ -32,7 +35,7 @@ const FloatHeader: React.FC = () => {
         </div>
 
         <h2 className="text-2xl md:text-4xl font-terminal mb-6 text-glow text-foreground">
-          "The Ritual of Computing Has Been Corrupted"
+          "{metadata.quotes.heroQuote}"
         </h2>
 
         <div className="text-lg text-neon-cyan font-terminal tracking-terminal">

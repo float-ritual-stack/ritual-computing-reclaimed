@@ -4,17 +4,27 @@ import RitualSection from '@/components/RitualSection';
 import QuoteBlock from '@/components/QuoteBlock';
 import CallToAction from '@/components/CallToAction';
 import Sigil from '@/components/Sigil';
+import DocumentHead from '@/components/DocumentHead';
+import { useSiteMetadata } from '@/hooks/useSiteMetadata';
 
 const Index: React.FC = () => {
+  const metadata = useSiteMetadata();
+  
   return (
     <div className="min-h-screen bg-background font-terminal">
+      <DocumentHead />
       <div className="max-w-4xl mx-auto px-6 py-12">
         <FloatHeader />
 
         {/* Opening quote */}
         <QuoteBlock variant="mystical" icon="⸻">
-          The ritual of computing has been corrupted—<br/>
-          and we're all pretending it's normal.
+          {metadata.quotes.heroQuote.split('—').map((part, index) => (
+            <span key={index}>
+              {part}
+              {index === 0 ? '—' : ''}
+              {index === 0 ? <br /> : ''}
+            </span>
+          ))}
         </QuoteBlock>
 
         <div className="text-center my-12 text-muted-foreground font-mono text-sm leading-relaxed tracking-terminal">
@@ -189,7 +199,7 @@ const Index: React.FC = () => {
         {/* Footer */}
         <footer className="text-center mt-16 pt-8 border-t border-neon-pink/30">
           <div className="text-sm font-mono text-muted-foreground space-y-2 tracking-terminal">
-            <p className="leading-relaxed">Come remember what that feels like.</p>
+            <p className="leading-relaxed">{metadata.quotes.taglines[1]}</p>
             <div className="flex justify-center gap-4">
               <Sigil symbol="⸻" className="text-neon-cyan" />
             </div>
