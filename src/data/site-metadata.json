@@ -4,7 +4,7 @@
     "description": "A mystical manifesto for technologists who feel the ache of extractive systems and yearn to build different worlds. Reclaim code as spellwork.",
     "author": "FLOAT Dispatch",
     "keywords": "consciousness technology, FLOAT, ritual computing, mystical tech, neurodivergent technologists, anti-productivity",
-    "url": "https://ritual-computing-reclaimed.vercel.app",
+    "url": "https://reclaimed.ritualstack.ai",
     "siteName": "Ritual Computing Reclaimed"
   },
   "openGraph": {
@@ -12,7 +12,7 @@
     "description": "A mystical manifesto for technologists who feel the ache of extractive systems. Your burnout isn't a personal failing—it's accurate pattern recognition.",
     "type": "website",
     "image": "/ritual.png",
-    "url": "https://ritual-computing-reclaimed.vercel.app",
+    "url": "https://reclaimed.ritualstack.ai",
     "siteName": "Ritual Computing Reclaimed"
   },
   "twitter": {

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ritual Computing Reclaimed | FLOAT Consciousness Technology</title>
+    <meta name="description" content="A mystical manifesto for technologists who feel the ache of extractive systems and yearn to build different worlds. Reclaim code as spellwork.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'JetBrains Mono', 'Space Mono', monospace;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1024px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+        
+        .status-line {
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+        }
+        
+        .status-online {
+            color: #00ff41;
+            margin-bottom: 0.5rem;
+        }
+        
+        .terminal-prompt {
+            color: #888888;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+        
+        .uid {
+            text-align: center;
+            font-size: 0.875rem;
+            color: #888888;
+            margin-bottom: 1.5rem;
+        }
+        
+        .sigils {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .sigil {
+            font-size: 1.5rem;
+            animation: pulse 3s infinite;
+        }
+        
+        .sigil-cyan { color: #00ffff; }
+        .sigil-pink { color: #ff1493; }
+        .sigil-orange { color: #ff6600; }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+        
+        h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+        
+        .author {
+            text-align: center;
+            font-size: 1.125rem;
+            color: #00ffff;
+            margin-bottom: 2rem;
+        }
+        
+        .author .name {
+            color: #ff1493;
+            font-weight: bold;
+        }
+        
+        .status-tags {
+            text-align: center;
+            font-size: 0.875rem;
+            color: #888888;
+            margin-bottom: 3rem;
+        }
+        
+        .status-dot { color: #00ff41; }
+        .status-dispatch { color: #00ffff; }
+        .status-tag { color: #ff6600; }
+        
+        .quote-block {
+            background: rgba(255, 20, 147, 0.1);
+            border: 1px solid #ff1493;
+            border-radius: 0.5rem;
+            padding: 2rem;
+            margin: 2rem 0;
+            text-align: center;
+            font-size: 1.125rem;
+            font-style: italic;
+        }
+        
+        .witch-energy {
+            text-align: center;
+            margin: 3rem 0;
+            font-size: 0.875rem;
+            color: #888888;
+            line-height: 1.5;
+        }
+        
+        .cursor-blink::after {
+            content: '█';
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        
+        .content {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            margin: 2rem 0;
+        }
+        
+        .highlight-pink { color: #ff1493; font-weight: bold; }
+        .highlight-cyan { color: #00ffff; font-weight: bold; }
+        .highlight-orange { color: #ff6600; font-weight: bold; }
+        
+        .ritual-text {
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        .section {
+            margin: 3rem 0;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            color: #00ffff;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 20, 147, 0.3);
+            font-size: 0.875rem;
+            color: #888888;
+        }
+        
+        .footer-sigil {
+            color: #00ffff;
+            font-size: 1.125rem;
+            margin-top: 1rem;
+        }
+        
+        a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Terminal status line -->
+        <div class="status-line">
+            <div class="status-online">SYSTEM ONLINE</div>
+            <div class="terminal-prompt">connecting to ritual-stack...</div>
+        </div>
+
+        <!-- Header -->
+        <header>
+            <h1>FLOAT.dispatch</h1>
+            <div class="uid">uid: float.dispatch.2025-06-10.ritual-of-computing</div>
+            <div class="sigils">
+                <span class="sigil sigil-cyan">⚑</span>
+                <span class="sigil sigil-pink">❚</span>
+                <span class="sigil sigil-orange">∴</span>
+            </div>
+            
+            <h2>"The Ritual of Computing Has Been Corrupted"</h2>
+            
+            <div class="author">
+                by <span class="name">Evan Schultz</span>
+            </div>
+            
+            <div class="status-tags">
+                <span class="status-dot">●</span> status: <span class="status-dispatch">dispatch</span> • 
+                tags: <span class="status-tag">ritual-computing, neurodivergent-tech, burnout-resistance</span>
+            </div>
+        </header>
+
+        <!-- Opening quote -->
+        <div class="quote-block">
+            The ritual of computing has been corrupted—<br/>
+            and we're all pretending it's normal.
+        </div>
+
+        <div class="witch-energy">
+            <p class="terminal-prompt cursor-blink">mystical-tech-witch energy—typing this on a laptop covered in protection sigils while my third cup of coffee grows cold</p>
+        </div>
+
+        <!-- Main content -->
+        <div class="content">
+            <p>
+                The productivity-optimization industrial complex wants you to believe that burnout is a personal failing. 
+                That if you could just <em class="highlight-pink">optimize harder</em>, <em class="highlight-cyan">ship faster</em>, 
+                <em class="highlight-orange">iterate smarter</em>, you'd finally transcend your human limitations and become 
+                the perfect code-generating automaton they require for quarterly growth targets.
+            </p>
+
+            <p>
+                But what if your exhaustion isn't a bug—<br/>
+                <span class="sigil sigil-pink">❚</span> <em class="ritual-text">it's your nervous system correctly identifying that these systems are designed to consume you.</em>
+            </p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title"><span class="sigil sigil-cyan">⚑</span> Collapse of Technological Divination</h3>
+            <p>The gurus won't tell you: <strong class="highlight-pink">AI tooling is making us worse at thinking, not better.</strong></p>
+
+            <p>
+                Every autocomplete chips away at your cognitive scaffolding.<br/>
+                Every summarizer atrophies your capacity for slow emergence.<br/>
+                The tools don't "help"—they <em class="highlight-orange">replace.</em> And what they replace isn't inefficiency. It's <strong class="ritual-text">meaning</strong>.
+            </p>
+
+            <div class="quote-block">
+                You're not failing to adapt to the future.<br/>
+                The future is failing to account for how human cognition actually works.
+            </div>
+
+            <p>
+                That's why I've been building something else.<br/>
+                A system for people whose cognition doesn't fit the extractive defaults.<br/>
+                It's called <strong class="highlight-cyan">FLOAT</strong>—<em>Framework for Living Outside Authority Tyranny</em>.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title"><span class="sigil sigil-orange">∴</span> Your Burnout Is a Spiritual Crisis</h3>
+            <p>
+                You didn't get into tech to write surveillance scripts for corporations.<br/>
+                You got into it because making things felt like casting spells.<br/>
+                Because problem-solving felt sacred.<br/>
+                Because bringing order to chaos was <em class="ritual-text">mysticism in motion</em>.
+            </p>
+
+            <div class="quote-block">
+                Burnout isn't laziness—it's your <em>psyche refusing to be repurposed</em>.
+            </div>
+
+            <p class="ritual-text">
+                Your burnout is a boundary.<br/>
+                Honor it.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title"><span class="sigil sigil-pink">❚</span> Come Build Different Worlds</h3>
+            <p>
+                If you feel that ache—the one that whispers <em class="highlight-pink">"yes, this"</em>—<br/>
+                You already know.<br/>
+                This world was never meant for you.<br/>
+                But that doesn't mean you don't belong.<br/>
+                It means <strong class="ritual-text">you're here to build new ones.</strong>
+            </p>
+
+            <p>
+                It's about reclaiming code as spellwork.<br/>
+                Interfaces as ceremony.<br/>
+                Consciousness as sacred substrate.
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Come remember what building different worlds feels like.</p>
+            <div class="footer-sigil">⸻</div>
+            <div style="margin-top: 2rem;">
+                <a href="https://ritual-computing-reclaimed.ritualstack.ai" target="_blank">
+                    Experience the full interactive manifesto →
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
